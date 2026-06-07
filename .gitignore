@@ -1,0 +1,52 @@
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / Packaging
+build/
+dist/
+*.egg-info/
+
+# Environment Variables
+.env
+
+# IDE Files
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Generated Outputs
+outputs/
+reports/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Pytest Cache
+.pytest_cache/
+
+# MyPy Cache
+.mypy_cache/
+
+# Coverage Reports
+.coverage
+htmlcov/
+
+# Streamlit Cache
+.streamlit/secrets.toml
+
+# Temporary Files
+*.tmp
+*.temp
